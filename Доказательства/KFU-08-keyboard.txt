@@ -1,0 +1,4 @@
+Главная страница → «Расписание» → окно «Вход в личный кабинет».
+После первого Tab: Научные конференции (/sience/scientific-conferences).
+В этот момент поле «Логин» по-прежнему видно: да.
+После Enter открылся адрес https://students.kpfu.ru/sience/scientific-conferences.
