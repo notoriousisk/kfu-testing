@@ -254,7 +254,7 @@ function notes(slide, cues, sources) {
     "3:50–4:35. Проверили три класса страниц: первую, внутреннюю и последнюю. На последней остаётся четыре конференции. После возврата на первую видны исходные десять.",
   ], [
     "https://students.kpfu.ru/sience/scientific-conferences",
-    "https://mumkintesting.tilda.ws/page9233412.html",
+    "https://trello.com/c/6WpdAwCp",
   ]);
 }
 
@@ -348,7 +348,7 @@ function notes(slide, cues, sources) {
   ], [
     "https://students.kpfu.ru/",
     "https://kpfu.ru/",
-    "https://mumkintesting.tilda.ws/page9233412.html",
+    "https://trello.com/c/7KBsh77I",
   ]);
 }
 
@@ -375,7 +375,7 @@ function notes(slide, cues, sources) {
     "Тест проходит, если выполняется его ожидаемый результат. Ссылка на другую тему или явная ошибка страницы означают провал при воспроизведении.",
     "Если браузер блокирует саму процедуру, записываем помеху в отчёт. Такой исход сам по себе не доказывает дефект сайта.",
   ], [
-    "Критерии приёмки итогового проекта, пункт 2.",
+    "https://trello.com/c/7KBsh77I",
   ]);
 }
 
@@ -401,7 +401,7 @@ function notes(slide, cues, sources) {
   notes(slide, [
     "Это программа проверок. Выполненные сценарии и их фактические результаты перечислены в протоколе прогона.",
   ], [
-    "https://mumkintesting.tilda.ws/page9233412.html",
+    "https://trello.com/c/6WpdAwCp",
   ]);
 }
 
@@ -428,7 +428,7 @@ function notes(slide, cues, sources) {
     "Негативная проверка здесь означает проверку запрета перехода за пределы списка. Мы проверяли видимые элементы управления.",
   ], [
     "https://students.kpfu.ru/sience/scientific-conferences",
-    "https://mumkintesting.tilda.ws/page9233412.html",
+    "https://trello.com/c/6WpdAwCp",
   ]);
 }
 
@@ -542,7 +542,7 @@ function notes(slide, cues, sources) {
     [72, 126, 1120, 38]);
   notes(slide, [
     "Сама таблица относится к конференциям. На ошибку указывает видимое расхождение двух подписей на одной странице.",
-    "Среда: встроенный браузер Codex, гость, 12 декабря 2026. Публичный номер сборки неизвестен.",
+    "Среда: встроенный браузер на macOS, гость, 12 декабря 2026. Публичный номер сборки неизвестен.",
   ], [
     "https://students.kpfu.ru",
     "https://students.kpfu.ru/sience/scientific-conferences",
@@ -572,7 +572,7 @@ function notes(slide, cues, sources) {
     [72, 610, 630, 44], { hyperlink: { url: "https://trello.com/c/SsM8H9xu" }, underline: true });
   notes(slide, [
     "Проблема в отсутствии обратной связи. Для несуществующего названия сама пустая выборка корректна.",
-    "Среда: встроенный браузер Codex, гость, 12 декабря 2026. Публичный номер сборки неизвестен.",
+    "Среда: встроенный браузер на macOS, гость, 12 декабря 2026. Публичный номер сборки неизвестен.",
   ], [
     "https://students.kpfu.ru/sience/scientific-conferences",
     "https://trello.com/c/SsM8H9xu",
@@ -601,7 +601,7 @@ function notes(slide, cues, sources) {
   notes(slide, [
     "Это возможные риски для портала. Карточки подтверждённых дефектов ведутся отдельно.",
   ], [
-    "Критерии приёмки итогового проекта, требования к анализу рисков.",
+    "https://trello.com/c/7KBsh77I",
   ]);
 }
 
