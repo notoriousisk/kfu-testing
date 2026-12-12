@@ -1,0 +1,11 @@
+{
+  "name": "kfu-testing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "slides": "node Презентация.mjs"
+  },
+  "dependencies": {
+    "pptxgenjs": "4.0.1"
+  }
+}
